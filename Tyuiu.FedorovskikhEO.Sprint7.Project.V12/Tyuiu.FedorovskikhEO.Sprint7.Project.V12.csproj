@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Tyuiu.FedorovskikhEO.Sprint7.Project.V12</RootNamespace>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib\Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib.csproj" />
+  </ItemGroup>
+</Project>

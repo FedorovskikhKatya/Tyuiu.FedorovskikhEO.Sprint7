@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.FedorovskikhEO.Sprint
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib", "Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib\Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib.csproj", "{D6B6C986-DBFB-4EBE-B3D4-FC5CB24B3405}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Test", "Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Test\Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Test.csproj", "{2E043D46-C0A7-46A2-A685-FD5BFEAF0370}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -43,6 +45,18 @@ Global
 		{D6B6C986-DBFB-4EBE-B3D4-FC5CB24B3405}.Release|x64.Build.0 = Release|Any CPU
 		{D6B6C986-DBFB-4EBE-B3D4-FC5CB24B3405}.Release|x86.ActiveCfg = Release|Any CPU
 		{D6B6C986-DBFB-4EBE-B3D4-FC5CB24B3405}.Release|x86.Build.0 = Release|Any CPU
+		{2E043D46-C0A7-46A2-A685-FD5BFEAF0370}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E043D46-C0A7-46A2-A685-FD5BFEAF0370}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E043D46-C0A7-46A2-A685-FD5BFEAF0370}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{2E043D46-C0A7-46A2-A685-FD5BFEAF0370}.Debug|x64.Build.0 = Debug|Any CPU
+		{2E043D46-C0A7-46A2-A685-FD5BFEAF0370}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{2E043D46-C0A7-46A2-A685-FD5BFEAF0370}.Debug|x86.Build.0 = Debug|Any CPU
+		{2E043D46-C0A7-46A2-A685-FD5BFEAF0370}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E043D46-C0A7-46A2-A685-FD5BFEAF0370}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E043D46-C0A7-46A2-A685-FD5BFEAF0370}.Release|x64.ActiveCfg = Release|Any CPU
+		{2E043D46-C0A7-46A2-A685-FD5BFEAF0370}.Release|x64.Build.0 = Release|Any CPU
+		{2E043D46-C0A7-46A2-A685-FD5BFEAF0370}.Release|x86.ActiveCfg = Release|Any CPU
+		{2E043D46-C0A7-46A2-A685-FD5BFEAF0370}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -50,6 +64,7 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{88D3C3A6-99AC-42B1-BEE8-61716824FDB5} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{D6B6C986-DBFB-4EBE-B3D4-FC5CB24B3405} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{2E043D46-C0A7-46A2-A685-FD5BFEAF0370} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {02228E3A-88F9-4676-B778-F1F12A575E12}

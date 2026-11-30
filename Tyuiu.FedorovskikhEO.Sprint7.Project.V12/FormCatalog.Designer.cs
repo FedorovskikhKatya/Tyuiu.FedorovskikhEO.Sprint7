@@ -7,6 +7,7 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             menuCatalog_FEO = new MenuStrip();
             menuFile_FEO = new ToolStripMenuItem();
+            menuOpenFile_FEO = new ToolStripMenuItem();
             menuExit_FEO = new ToolStripMenuItem();
             dataGridViewComputers_FEO = new DataGridView();
             columnManufacturer_FEO = new DataGridViewTextBoxColumn();
@@ -22,6 +23,7 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
             columnNotes_FEO = new DataGridViewTextBoxColumn();
             statusCatalog_FEO = new StatusStrip();
             labelCount_FEO = new ToolStripStatusLabel();
+            labelFileName_FEO = new ToolStripStatusLabel();
             menuCatalog_FEO.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewComputers_FEO).BeginInit();
             statusCatalog_FEO.SuspendLayout();
@@ -39,15 +41,23 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
             // 
             // menuFile_FEO
             // 
-            menuFile_FEO.DropDownItems.AddRange(new ToolStripItem[] { menuExit_FEO });
+            menuFile_FEO.DropDownItems.AddRange(new ToolStripItem[] { menuOpenFile_FEO, menuExit_FEO });
             menuFile_FEO.Name = "menuFile_FEO";
             menuFile_FEO.Size = new Size(59, 24);
             menuFile_FEO.Text = "Файл";
             // 
+            // menuOpenFile_FEO
+            // 
+            menuOpenFile_FEO.Name = "menuOpenFile_FEO";
+            menuOpenFile_FEO.ShortcutKeys = Keys.Control | Keys.O;
+            menuOpenFile_FEO.Size = new Size(244, 26);
+            menuOpenFile_FEO.Text = "Открыть CSV…";
+            menuOpenFile_FEO.Click += MenuOpenFile_Click_FEO;
+            // 
             // menuExit_FEO
             // 
             menuExit_FEO.Name = "menuExit_FEO";
-            menuExit_FEO.Size = new Size(136, 26);
+            menuExit_FEO.Size = new Size(244, 26);
             menuExit_FEO.Text = "Выход";
             menuExit_FEO.Click += MenuExit_Click_FEO;
             // 
@@ -70,7 +80,7 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
             dataGridViewComputers_FEO.RowHeadersVisible = false;
             dataGridViewComputers_FEO.RowHeadersWidth = 51;
             dataGridViewComputers_FEO.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridViewComputers_FEO.Size = new Size(1280, 773);
+            dataGridViewComputers_FEO.Size = new Size(1280, 771);
             dataGridViewComputers_FEO.TabIndex = 0;
             dataGridViewComputers_FEO.CellContentClick += dataGridViewComputers_FEO_CellContentClick;
             // 
@@ -178,17 +188,23 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
             // statusCatalog_FEO
             // 
             statusCatalog_FEO.ImageScalingSize = new Size(20, 20);
-            statusCatalog_FEO.Items.AddRange(new ToolStripItem[] { labelCount_FEO });
-            statusCatalog_FEO.Location = new Point(0, 803);
+            statusCatalog_FEO.Items.AddRange(new ToolStripItem[] { labelCount_FEO, labelFileName_FEO });
+            statusCatalog_FEO.Location = new Point(0, 801);
             statusCatalog_FEO.Name = "statusCatalog_FEO";
             statusCatalog_FEO.Padding = new Padding(1, 0, 16, 0);
-            statusCatalog_FEO.Size = new Size(1280, 24);
+            statusCatalog_FEO.Size = new Size(1280, 26);
             statusCatalog_FEO.TabIndex = 1;
             // 
             // labelCount_FEO
             // 
             labelCount_FEO.Name = "labelCount_FEO";
-            labelCount_FEO.Size = new Size(0, 18);
+            labelCount_FEO.Size = new Size(0, 20);
+            // 
+            // labelFileName_FEO
+            // 
+            labelFileName_FEO.Name = "labelFileName_FEO";
+            labelFileName_FEO.Size = new Size(118, 20);
+            labelFileName_FEO.Text = "Файл не открыт";
             // 
             // FormCatalog_FEO
             // 
@@ -216,6 +232,7 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
 
         private MenuStrip menuCatalog_FEO;
         private ToolStripMenuItem menuFile_FEO;
+        private ToolStripMenuItem menuOpenFile_FEO;
         private ToolStripMenuItem menuExit_FEO;
         private DataGridView dataGridViewComputers_FEO;
         private DataGridViewTextBoxColumn columnManufacturer_FEO;
@@ -231,5 +248,6 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
         private DataGridViewTextBoxColumn columnNotes_FEO;
         private StatusStrip statusCatalog_FEO;
         private ToolStripStatusLabel labelCount_FEO;
+        private ToolStripStatusLabel labelFileName_FEO;
     }
 }

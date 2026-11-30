@@ -9,5 +9,6 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib\Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib.csproj" />
+    <Content Include="..\Data\computers.csv" Link="Data\computers.csv" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

@@ -24,14 +24,19 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib
                 if (fields.Length != 11)
                     throw new InvalidDataException("В записи " + (i + 1) + " должно быть 11 полей.");
 
-                decimal frequency = decimal.Parse(fields[3], NumberStyles.AllowDecimalPoint, CultureInfo.InvariantCulture);
-                int ram = Convert.ToInt32(fields[4]);
-                int disk = Convert.ToInt32(fields[5]);
-                DateTime date = DateTime.ParseExact(fields[6], "yyyy-MM-dd", CultureInfo.InvariantCulture);
-                computers.Add(new Computer_FEO(fields[0], fields[1], fields[2], frequency, ram, disk,
-                    date, fields[7], fields[8], fields[9], fields[10]));
+                computers.Add(CreateComputer_FEO(fields, "yyyy-MM-dd"));
             }
             return computers;
+        }
+
+        public Computer_FEO CreateComputer_FEO(string[] fields, string dateFormat)
+        {
+            decimal frequency = decimal.Parse(fields[3], NumberStyles.AllowDecimalPoint, CultureInfo.InvariantCulture);
+            int ram = Convert.ToInt32(fields[4]);
+            int disk = Convert.ToInt32(fields[5]);
+            DateTime date = DateTime.ParseExact(fields[6], dateFormat, CultureInfo.InvariantCulture);
+            return new Computer_FEO(fields[0], fields[1], fields[2], frequency, ram, disk,
+                date, fields[7], fields[8], fields[9], fields[10]);
         }
 
         private string[] ReadFields_FEO(string row)

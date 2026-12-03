@@ -1,9 +1,10 @@
 namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
 {
-    partial class FormCatalog_FEO
+    partial class FormMain_FEO
     {
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormMain_FEO));
             menuCatalog_FEO = new MenuStrip();
             menuFile_FEO = new ToolStripMenuItem();
             menuOpenFile_FEO = new ToolStripMenuItem();
@@ -12,6 +13,7 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
             buttonAddComputer_FEO = new Button();
             buttonEditComputer_FEO = new Button();
             buttonSaveCatalog_FEO = new Button();
+            buttonShowStatistics_FEO = new Button();
             panelFilter_FEO = new Panel();
             labelSearch_FEO = new Label();
             textBoxSearch_FEO = new TextBox();
@@ -68,32 +70,48 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
 
             panelActions_FEO.Name = "panelActions_FEO";
             panelActions_FEO.Dock = DockStyle.Top;
-            panelActions_FEO.Height = 44;
+            panelActions_FEO.Height = 64;
             panelActions_FEO.TabIndex = 0;
             panelActions_FEO.Controls.Add(buttonAddComputer_FEO);
             panelActions_FEO.Controls.Add(buttonEditComputer_FEO);
             panelActions_FEO.Controls.Add(buttonSaveCatalog_FEO);
+            panelActions_FEO.Controls.Add(buttonShowStatistics_FEO);
 
             buttonAddComputer_FEO.Name = "buttonAddComputer_FEO";
             buttonAddComputer_FEO.Text = "Добавить";
+            buttonAddComputer_FEO.Image = (Image)resources.GetObject("buttonAddComputer_FEO.Image");
+            buttonAddComputer_FEO.TextImageRelation = TextImageRelation.ImageBeforeText;
             buttonAddComputer_FEO.Location = new Point(8, 6);
-            buttonAddComputer_FEO.Size = new Size(112, 32);
+            buttonAddComputer_FEO.Size = new Size(134, 52);
             buttonAddComputer_FEO.TabIndex = 0;
             buttonAddComputer_FEO.Click += ButtonAddComputer_Click_FEO;
 
             buttonEditComputer_FEO.Name = "buttonEditComputer_FEO";
             buttonEditComputer_FEO.Text = "Изменить";
-            buttonEditComputer_FEO.Location = new Point(128, 6);
-            buttonEditComputer_FEO.Size = new Size(112, 32);
+            buttonEditComputer_FEO.Image = (Image)resources.GetObject("buttonEditComputer_FEO.Image");
+            buttonEditComputer_FEO.TextImageRelation = TextImageRelation.ImageBeforeText;
+            buttonEditComputer_FEO.Location = new Point(150, 6);
+            buttonEditComputer_FEO.Size = new Size(134, 52);
             buttonEditComputer_FEO.TabIndex = 1;
             buttonEditComputer_FEO.Click += ButtonEditComputer_Click_FEO;
 
             buttonSaveCatalog_FEO.Name = "buttonSaveCatalog_FEO";
             buttonSaveCatalog_FEO.Text = "Сохранить";
-            buttonSaveCatalog_FEO.Location = new Point(248, 6);
-            buttonSaveCatalog_FEO.Size = new Size(112, 32);
+            buttonSaveCatalog_FEO.Image = (Image)resources.GetObject("buttonSaveCatalog_FEO.Image");
+            buttonSaveCatalog_FEO.TextImageRelation = TextImageRelation.ImageBeforeText;
+            buttonSaveCatalog_FEO.Location = new Point(292, 6);
+            buttonSaveCatalog_FEO.Size = new Size(142, 52);
             buttonSaveCatalog_FEO.TabIndex = 2;
             buttonSaveCatalog_FEO.Click += ButtonSaveCatalog_Click_FEO;
+
+            buttonShowStatistics_FEO.Name = "buttonShowStatistics_FEO";
+            buttonShowStatistics_FEO.Text = "Статистика";
+            buttonShowStatistics_FEO.Image = (Image)resources.GetObject("buttonShowStatistics_FEO.Image");
+            buttonShowStatistics_FEO.TextImageRelation = TextImageRelation.ImageBeforeText;
+            buttonShowStatistics_FEO.Location = new Point(442, 6);
+            buttonShowStatistics_FEO.Size = new Size(148, 52);
+            buttonShowStatistics_FEO.TabIndex = 3;
+            buttonShowStatistics_FEO.Click += ShowStatistics_Click_FEO;
 
             panelFilter_FEO.Name = "panelFilter_FEO";
             panelFilter_FEO.Dock = DockStyle.Top;
@@ -138,14 +156,16 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
             comboBoxSort_FEO.Name = "comboBoxSort_FEO";
             comboBoxSort_FEO.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBoxSort_FEO.Location = new Point(370, 26);
-            comboBoxSort_FEO.Width = 212;
+            comboBoxSort_FEO.Width = 194;
             comboBoxSort_FEO.TabIndex = 2;
             comboBoxSort_FEO.SelectedIndexChanged += FilterChanged_FEO;
 
             buttonResetFilter_FEO.Name = "buttonResetFilter_FEO";
             buttonResetFilter_FEO.Text = "Сбросить";
-            buttonResetFilter_FEO.Location = new Point(594, 24);
-            buttonResetFilter_FEO.Size = new Size(100, 32);
+            buttonResetFilter_FEO.Image = (Image)resources.GetObject("buttonResetFilter_FEO.Image");
+            buttonResetFilter_FEO.TextImageRelation = TextImageRelation.ImageBeforeText;
+            buttonResetFilter_FEO.Location = new Point(574, 7);
+            buttonResetFilter_FEO.Size = new Size(128, 52);
             buttonResetFilter_FEO.TabIndex = 3;
             buttonResetFilter_FEO.Click += ButtonResetFilter_Click_FEO;
 
@@ -168,18 +188,17 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
             dataGridViewComputers_FEO.Columns.Add(columnPhone_FEO);
             dataGridViewComputers_FEO.Columns.Add(columnNotes_FEO);
             dataGridViewComputers_FEO.Dock = DockStyle.Fill;
-            dataGridViewComputers_FEO.Location = new Point(0, 138);
+            dataGridViewComputers_FEO.Location = new Point(0, 158);
             dataGridViewComputers_FEO.Margin = new Padding(3, 4, 3, 4);
             dataGridViewComputers_FEO.MultiSelect = false;
             dataGridViewComputers_FEO.Name = "dataGridViewComputers_FEO";
             dataGridViewComputers_FEO.RowHeadersVisible = false;
             dataGridViewComputers_FEO.RowHeadersWidth = 51;
             dataGridViewComputers_FEO.SelectionMode = DataGridViewSelectionMode.CellSelect;
-            dataGridViewComputers_FEO.Size = new Size(1280, 663);
+            dataGridViewComputers_FEO.Size = new Size(1280, 643);
             dataGridViewComputers_FEO.TabIndex = 2;
             dataGridViewComputers_FEO.CellValueChanged += GridValueChanged_FEO;
             dataGridViewComputers_FEO.Leave += GridLeave_FEO;
-            dataGridViewComputers_FEO.CellContentClick += dataGridViewComputers_FEO_CellContentClick;
 
             columnManufacturer_FEO.HeaderText = "Производитель";
             columnManufacturer_FEO.MinimumWidth = 6;
@@ -263,12 +282,11 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
             MainMenuStrip = menuCatalog_FEO;
             Margin = new Padding(3, 4, 3, 4);
             MinimumSize = new Size(729, 571);
-            Name = "FormCatalog_FEO";
+            Name = "FormMain_FEO";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Каталог персональных ЭВМ";
-            FormClosing += FormCatalog_Closing_FEO;
-            KeyDown += FormCatalog_KeyDown_FEO;
-            Load += FormCatalog_FEO_Load;
+            FormClosing += FormMain_Closing_FEO;
+            KeyDown += FormMain_KeyDown_FEO;
             menuCatalog_FEO.ResumeLayout(false);
             menuCatalog_FEO.PerformLayout();
             panelActions_FEO.ResumeLayout(false);
@@ -289,6 +307,7 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
         private Button buttonAddComputer_FEO;
         private Button buttonEditComputer_FEO;
         private Button buttonSaveCatalog_FEO;
+        private Button buttonShowStatistics_FEO;
         private Panel panelFilter_FEO;
         private Label labelSearch_FEO;
         private TextBox textBoxSearch_FEO;

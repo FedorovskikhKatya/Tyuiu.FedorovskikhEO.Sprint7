@@ -2,7 +2,7 @@ using Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib;
 
 namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
 {
-    public partial class FormCatalog_FEO : Form
+    public partial class FormMain_FEO : Form
     {
         private DataService_FEO dataService_FEO = new DataService_FEO();
         private CatalogQuery_FEO catalogQuery_FEO = new CatalogQuery_FEO();
@@ -11,7 +11,7 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
         private string filePath_FEO = "";
         private bool hasChanges_FEO;
 
-        public FormCatalog_FEO()
+        public FormMain_FEO()
         {
             InitializeComponent();
             comboBoxSort_FEO.Items.Add("Исходный порядок");
@@ -81,18 +81,21 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
             updatingFilters_FEO = false;
         }
 
-        private void ApplyFilters_FEO()
+        private List<string[]> GetVisibleRows_FEO()
         {
             string manufacturer = "";
             if (comboBoxManufacturer_FEO.SelectedIndex > 0)
                 manufacturer = comboBoxManufacturer_FEO.Text;
-            List<string[]> visibleRows = catalogQuery_FEO.SelectRows_FEO(catalogRows_FEO,
+            return catalogQuery_FEO.SelectRows_FEO(catalogRows_FEO,
                 textBoxSearch_FEO.Text, manufacturer, comboBoxSort_FEO.SelectedIndex);
+        }
 
+        private void ApplyFilters_FEO()
+        {
             object? selectedRecord = dataGridViewComputers_FEO.CurrentRow?.Tag;
             int column = dataGridViewComputers_FEO.CurrentCellAddress.X;
             dataGridViewComputers_FEO.Rows.Clear();
-            foreach (string[] fields in visibleRows)
+            foreach (string[] fields in GetVisibleRows_FEO())
             {
                 int row = dataGridViewComputers_FEO.Rows.Add(fields);
                 dataGridViewComputers_FEO.Rows[row].Tag = fields;
@@ -134,6 +137,16 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
         private void ButtonResetFilter_Click_FEO(object? sender, EventArgs e)
         {
             ResetFilters_FEO();
+        }
+
+        private void ShowStatistics_Click_FEO(object? sender, EventArgs e)
+        {
+            dataGridViewComputers_FEO.EndEdit();
+            using (FormStatistics_FEO formStatistics_FEO = new FormStatistics_FEO())
+            {
+                formStatistics_FEO.ShowRows_FEO(GetVisibleRows_FEO());
+                formStatistics_FEO.ShowDialog(this);
+            }
         }
 
         private void MenuOpenFile_Click_FEO(object? sender, EventArgs e)
@@ -205,16 +218,13 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
             List<Computer_FEO> computers = new List<Computer_FEO>();
             for (int row = 0; row < catalogRows_FEO.Count; row++)
             {
+                if (string.Join("", catalogRows_FEO[row]) == "")
+                    continue;
                 string[] fields = new string[catalogRows_FEO[row].Length];
-                bool emptyRow = true;
                 for (int i = 0; i < fields.Length; i++)
                 {
                     fields[i] = catalogRows_FEO[row][i];
-                    if (fields[i] != "")
-                        emptyRow = false;
                 }
-                if (emptyRow)
-                    continue;
 
                 fields[3] = fields[3].Replace(',', '.');
                 try
@@ -259,17 +269,23 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
                 MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2) == DialogResult.Yes;
         }
 
-        private void FormCatalog_Closing_FEO(object? sender, FormClosingEventArgs e)
+        private void FormMain_Closing_FEO(object? sender, FormClosingEventArgs e)
         {
             e.Cancel = !ConfirmChanges_FEO();
         }
 
-        private void FormCatalog_KeyDown_FEO(object? sender, KeyEventArgs e)
+        private void FormMain_KeyDown_FEO(object? sender, KeyEventArgs e)
         {
             if (e.Control && e.KeyCode == Keys.S)
             {
                 e.SuppressKeyPress = true;
                 buttonSaveCatalog_FEO.PerformClick();
+            }
+            if (e.Control && e.KeyCode == Keys.I)
+            {
+                e.SuppressKeyPress = true;
+                buttonShowStatistics_FEO.Focus();
+                buttonShowStatistics_FEO.PerformClick();
             }
         }
 
@@ -278,13 +294,5 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
             Close();
         }
 
-        private void FormCatalog_FEO_Load(object? sender, EventArgs e)
-        {
-        }
-
-        private void dataGridViewComputers_FEO_CellContentClick(object? sender, DataGridViewCellEventArgs e)
-        {
-        }
     }
 }
- 

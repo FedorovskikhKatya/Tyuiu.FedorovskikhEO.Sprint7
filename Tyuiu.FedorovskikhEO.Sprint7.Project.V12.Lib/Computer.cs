@@ -1,6 +1,3 @@
-using System.ComponentModel;
-using Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib;
-
 namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib
 {
     public class Computer_FEO
@@ -31,8 +28,7 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib
             Address = address;
             Phone = phone;
             Notes = notes;
-
-        }           
+        }
     }
 }
 

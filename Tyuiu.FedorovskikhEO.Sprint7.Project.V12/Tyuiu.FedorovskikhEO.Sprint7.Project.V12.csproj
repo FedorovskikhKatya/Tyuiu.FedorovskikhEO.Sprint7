@@ -8,6 +8,7 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
+    <PackageReference Include="WinForms.DataVisualization" Version="1.10.2" />
     <ProjectReference Include="..\Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib\Tyuiu.FedorovskikhEO.Sprint7.Project.V12.Lib.csproj" />
     <Content Include="..\Data\computers.csv" Link="Data\computers.csv" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>

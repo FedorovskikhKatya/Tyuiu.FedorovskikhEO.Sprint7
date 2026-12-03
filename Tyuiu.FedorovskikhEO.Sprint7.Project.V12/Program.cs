@@ -6,7 +6,7 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
         private static void Main()
         {
             ApplicationConfiguration.Initialize();
-            Application.Run(new FormCatalog_FEO());
+            Application.Run(new FormMain_FEO());
         }
     }
 }

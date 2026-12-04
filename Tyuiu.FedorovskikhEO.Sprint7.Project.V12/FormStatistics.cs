@@ -63,5 +63,15 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
                 chartManufacturers_FEO.ChartAreas[0].AxisY.Interval = 1;
             chartManufacturers_FEO.Visible = true;
         }
+
+        private void chartManufacturers_FEO_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void buttonCloseStatistics_FEO_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

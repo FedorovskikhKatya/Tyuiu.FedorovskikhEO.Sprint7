@@ -294,5 +294,30 @@ namespace Tyuiu.FedorovskikhEO.Sprint7.Project.V12
             Close();
         }
 
+        private void MenuUserGuide_Click_FEO(object? sender, EventArgs e)
+        {
+            using (FormUserGuide_FEO formUserGuide_FEO = new FormUserGuide_FEO())
+            {
+                formUserGuide_FEO.ShowDialog(this);
+            }
+        }
+
+        private void MenuAbout_Click_FEO(object? sender, EventArgs e)
+        {
+            using (FormAbout_FEO formAbout_FEO = new FormAbout_FEO())
+            {
+                formAbout_FEO.ShowDialog(this);
+            }
+        }
+
+        private void FormMain_FEO_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panelActions_FEO_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

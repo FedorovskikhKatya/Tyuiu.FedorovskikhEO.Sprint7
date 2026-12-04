@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="textBoxGuide_FEO.Text" xml:space="preserve">
+    <value>Открытие каталога
+
+В меню «Файл» выберите «Открыть CSV». Для знакомства с программой откройте computers.csv из папки Data.
+
+
+
+Ввод и редактирование
+
+Нажмите «Добавить» и заполните новую строку. Частоту укажите в ГГц, объёмы памяти и диска — целыми числами в ГБ, дату — в формате ДД.ММ.ГГГГ. Чтобы исправить значение, выберите ячейку, нажмите «Изменить» или F2. Нажмите Enter для завершения ввода.
+
+
+
+Поиск и сортировка
+
+Введите часть названия модели, процессора, производителя или продавца. Выберите производителя и порядок сортировки. Кнопка «Сбросить» возвращает все строки в исходном порядке.
+
+
+
+Статистика
+
+Нажмите «Статистика», чтобы посмотреть показатели ОЗУ по видимым строкам. На диаграмме можно увидеть число компьютеров каждого производителя.
+
+
+
+Сохранение
+
+Нажмите «Сохранить» или Ctrl+S и выберите имя файла. В CSV записывается весь каталог, включая строки, скрытые фильтром.</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="buttonCloseGuide_FEO.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        bwAAAABJRU5ErkJggg==
+</value>
+  </data>
+</root>
